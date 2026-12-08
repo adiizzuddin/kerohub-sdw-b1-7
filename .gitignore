@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+src/config/db.php
+src/assets/uploads/*
+!src/assets/uploads/.gitkeep
+.DS_Store
+Thumbs.db
+*.log
